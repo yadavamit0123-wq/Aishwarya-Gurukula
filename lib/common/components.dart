@@ -39,21 +39,16 @@ import '../app/models/course_model.dart';
 
 
 
-/// Brand logo (launcher / splash / auth screens).
-Widget appBrandLogo({double size = 120, double cornerRadius = 22}) {
-  final inset = size * 0.1;
-  return ClipRRect(
-    borderRadius: BorderRadius.circular(cornerRadius),
-    child: SizedBox(
-      width: size,
-      height: size,
-      child: Padding(
-        padding: EdgeInsets.all(inset),
-        child: Image.asset(
-          AppAssets.appLogoPng,
-          fit: BoxFit.contain,
-        ),
-      ),
+/// Brand logo — splash, auth, drawer (transparent PNG, same artwork as launcher).
+Widget appSplashLogo({double size = 132}) => appBrandLogo(size: size);
+
+Widget appBrandLogo({double size = 120}) {
+  return SizedBox(
+    width: size,
+    height: size,
+    child: Image.asset(
+      AppAssets.appLogoSplashPng,
+      fit: BoxFit.contain,
     ),
   );
 }

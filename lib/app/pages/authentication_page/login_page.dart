@@ -134,7 +134,7 @@ class _LoginPageState extends State<LoginPage> {
                     children: [
       
                       space(getSize().height * .06),
-                      Center(child: appBrandLogo(size: 84, cornerRadius: 20)),
+                      Center(child: appBrandLogo(size: 84)),
                       space(16),
       
                       // title

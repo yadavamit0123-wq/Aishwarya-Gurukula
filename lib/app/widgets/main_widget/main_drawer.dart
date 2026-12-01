@@ -118,7 +118,7 @@ class _MainDrawerState extends State<MainDrawer> {
                                         child: Padding(
                                           padding: const EdgeInsets.all(8),
                                           child: Image.asset(
-                                            AppAssets.appLogoPng,
+                                            AppAssets.appLogoSplashPng,
                                             fit: BoxFit.contain,
                                           ),
                                         ),

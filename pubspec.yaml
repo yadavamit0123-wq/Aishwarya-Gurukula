@@ -119,7 +119,7 @@ flutter_launcher_icons:
   ios: true
   image_path: assets/image/png/app_icon.png
   adaptive_icon_background: "#FFFFFF"
-  adaptive_icon_foreground: assets/image/png/app_icon.png
+  adaptive_icon_foreground: assets/image/png/app_icon_adaptive_foreground.png
   remove_alpha_ios: true
 
 flutter_native_splash:
@@ -128,10 +128,10 @@ flutter_native_splash:
   web: false
   color: "#FFFFFF"
   color_dark: "#FFFFFF"
-  image: assets/image/png/app_icon.png
+  image: assets/image/png/app_logo_splash.png
   android_12:
     color: "#FFFFFF"
-    image: assets/image/png/app_icon.png
+    image: assets/image/png/app_logo_splash.png
 
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec
