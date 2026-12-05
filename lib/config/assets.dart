@@ -8,7 +8,9 @@ class AppAssets {
   static const String placePng = '${_basePng}place.jpg';
   static const String splashPng = '${_basePng}splash-bg.png';
   static const String appLogoPng = '${_basePng}app_icon.png';
-  /// Splash only — logo without white squircle background (transparent PNG).
+  /// In-app logo (splash/auth) — cropped artwork, transparent background.
+  static const String appLogoBrandPng = '${_basePng}app_logo_brand.png';
+  /// Native splash center image (512×512 canvas).
   static const String appLogoSplashPng = '${_basePng}app_logo_splash.png';
   static const String introBgPng = '${_basePng}intro-bg.png';
   static const String paypalPng = '${_basePng}paypal.png';

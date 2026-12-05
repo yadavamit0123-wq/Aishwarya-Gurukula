@@ -342,7 +342,7 @@ class _VerifyCodePageState extends State<VerifyCodePage> {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     space(getSize().height * .06),
-                    Center(child: appBrandLogo(size: 84)),
+                    Center(child: appBrandLogo(width: 200)),
                     space(16),
                     Row(
                       children: [

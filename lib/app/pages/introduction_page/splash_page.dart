@@ -94,7 +94,7 @@ class _SplashPageState extends State<SplashPage> with SingleTickerProviderStateM
 
             const Spacer(),const Spacer(),
 
-            Center(child: appSplashLogo(size: 140)),
+            Center(child: appSplashLogo(width: 280)),
             // Stack(
             //   alignment: Alignment.center,
             //

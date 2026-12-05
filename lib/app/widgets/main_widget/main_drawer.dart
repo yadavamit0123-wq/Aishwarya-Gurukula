@@ -116,9 +116,9 @@ class _MainDrawerState extends State<MainDrawer> {
                                       child: ClipRRect(
                                         borderRadius: BorderRadius.circular(14),
                                         child: Padding(
-                                          padding: const EdgeInsets.all(8),
+                                          padding: const EdgeInsets.all(6),
                                           child: Image.asset(
-                                            AppAssets.appLogoSplashPng,
+                                            AppAssets.appLogoBrandPng,
                                             fit: BoxFit.contain,
                                           ),
                                         ),
